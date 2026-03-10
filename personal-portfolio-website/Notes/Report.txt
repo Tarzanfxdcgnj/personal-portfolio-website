@@ -1,0 +1,14 @@
+Personal Portfolio Website – Cybersecurity & Computing Focus
+
+This project is a personal portfolio website designed to showcase my academic background, interests in cybersecurity,
+and computing skills. It serves as a digital portfolio to present completed projects, educational achievements, and 
+professional information in a clear, structured format.The website includes multiple sections: Home, My Background,
+My Computer Science Interests, and Contact Me. It incorporates HTML, CSS, and external libraries like Google Fonts
+and Font Awesome for styling and icons. Embedded multimedia, such as YouTube videos of my schools, enhances engagement
+and provides a visual representation of my educational journey.Key tasks involved designing responsive navigation,
+structuring pages for readability, linking sections, and integrating social media and GitHub links. Screenshots and page
+previews document the design.This project demonstrates my ability to organize and present technical and personal information
+professionally, an essential skill in cybersecurity and computing environments. It also highlights my web development skills,
+including layout, styling, and user experience considerations.
+
+Author: Bryan Adonye Pepple – Cybersecurity Student, Robert Gordon University
